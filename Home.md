@@ -1,3 +1,5 @@
+![](https://user-images.githubusercontent.com/33414863/37078200-966a3d1e-21de-11e8-8a6c-493e8532f768.png)
+
 En noir : mur
 En bleu : cable et prise Ethernet (installé par l’électricien)
 En violet : cable Ethernet que tu devras brancher pour que tout fonctionne
